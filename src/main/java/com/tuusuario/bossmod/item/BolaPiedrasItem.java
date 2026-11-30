@@ -1,5 +1,6 @@
 package com.tuusuario.bossmod.item;
 
+import com.tuusuario.bossmod.BossMod;
 import com.tuusuario.bossmod.entity.BolaPiedrasEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.projectile.ProjectileEntity;
