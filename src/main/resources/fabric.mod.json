@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "bossmod",
+  "version": "${version}",
+  "name": "BossMod",
+  "description": "Totem, Tirachina, Bola de Piedras, Niebla, Flauta Oscura, Serpentina y Vehiculos Hibridos para Fabric 1.21.4.",
+  "authors": [
+    "BossMod Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.tuusuario.bossmod.BossMod"
+    ],
+    "client": [
+      "com.tuusuario.bossmod.BossModClient"
+    ]
+  },
+  "mixins": [
+    "bossmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
