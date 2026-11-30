@@ -17,7 +17,7 @@ import net.minecraft.util.math.Position;
 import net.minecraft.world.World;
 
 public class BolaPiedrasItem extends Item implements ProjectileItem {
-    public BolaPiedrasItem(Settings settings) {
+    public BolaPiedrasItem(Item.Settings settings) {
         super(settings);
     }
 
