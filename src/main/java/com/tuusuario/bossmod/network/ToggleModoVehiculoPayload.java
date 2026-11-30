@@ -12,9 +12,9 @@ public record ToggleModoVehiculoPayload(boolean alternarModo, boolean subir, boo
 
     public static final PacketCodec<RegistryByteBuf, ToggleModoVehiculoPayload> CODEC =
             PacketCodec.tuple(
-                    PacketCodecs.BOOL, ToggleModoVehiculoPayload::alternarModo,
-                    PacketCodecs.BOOL, ToggleModoVehiculoPayload::subir,
-                    PacketCodecs.BOOL, ToggleModoVehiculoPayload::bajar,
+                    PacketCodecs.BOOLEAN, ToggleModoVehiculoPayload::alternarModo,
+                    PacketCodecs.BOOLEAN, ToggleModoVehiculoPayload::subir,
+                    PacketCodecs.BOOLEAN, ToggleModoVehiculoPayload::bajar,
                     ToggleModoVehiculoPayload::new
             );
 
