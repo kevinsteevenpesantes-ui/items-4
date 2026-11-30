@@ -12,18 +12,17 @@ import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
 import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.World;
-import org.joml.Vector3f;
 
 public class SerpentinaItem extends Item {
-    private static final Vector3f[] COLORES_CONFETI = {
-            new Vector3f(1.0f, 0.2f, 0.2f),
-            new Vector3f(0.2f, 0.8f, 1.0f),
-            new Vector3f(1.0f, 0.9f, 0.1f),
-            new Vector3f(0.3f, 1.0f, 0.4f),
-            new Vector3f(0.9f, 0.3f, 1.0f)
+    private static final int[] COLORES_CONFETI = {
+            0xFF3333, // Rojo
+            0x33CCFF, // Celeste
+            0xFFE61A, // Amarillo
+            0x4DFF66, // Verde
+            0xE64DFF  // Magenta
     };
 
-    public SerpentinaItem(Settings settings) {
+    public SerpentinaItem(Item.Settings settings) {
         super(settings);
     }
 
@@ -39,7 +38,7 @@ public class SerpentinaItem extends Item {
                     SoundEvents.ENTITY_FIREWORK_ROCKET_BLAST, SoundCategory.PLAYERS, 0.7f, 1.6f);
 
             for (int i = 0; i < 35; i++) {
-                Vector3f color = COLORES_CONFETI[world.random.nextInt(COLORES_CONFETI.length)];
+                int color = COLORES_CONFETI[world.random.nextInt(COLORES_CONFETI.length)];
                 DustParticleEffect confeti = new DustParticleEffect(color, 1.1f);
 
                 double vx = mirada.x * 0.4 + (world.random.nextDouble() - 0.5) * 0.6;
